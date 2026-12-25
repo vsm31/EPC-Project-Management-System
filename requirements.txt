@@ -3,3 +3,5 @@ numpy
 streamlit
 plotly 
 scikit-learn
+reportlab
+kaleido
