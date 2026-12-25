@@ -43,7 +43,7 @@ PROJECT_ROOT = Path(__file__).resolve().parent
 
 DB_PATH = PROJECT_ROOT / "database" / "epc_projects.db"
 
-MODEL_PATH = PROJECT_ROOT / "models" / "delay_prediction.pkl"
+MODEL_PATH = PROJECT_ROOT / "Models" / "delay_prediction.pkl"
 
 
 # ==========================================
